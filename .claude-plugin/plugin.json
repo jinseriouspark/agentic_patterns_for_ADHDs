@@ -1,0 +1,10 @@
+{
+  "name": "strandline",
+  "version": "0.1.0",
+  "description": "A workflow environment for people whose minds run many threads at once: capture fast, converge on one action, keep every file in one home.",
+  "author": {
+    "name": "jinseriouspark"
+  },
+  "license": "MIT",
+  "skills": "./skills"
+}
