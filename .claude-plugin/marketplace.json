@@ -1,0 +1,13 @@
+{
+  "name": "agentic-patterns-for-adhds",
+  "owner": {
+    "name": "jinseriouspark"
+  },
+  "plugins": [
+    {
+      "name": "strandline",
+      "source": "./",
+      "description": "A workflow environment for people whose minds run many threads at once: capture fast, converge on one action, keep every file in one home."
+    }
+  ]
+}
